@@ -61,6 +61,8 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 ### Audio Software
 
+- [Tone Forge](https://hannes-software.com/tone-forge/) - Offline visual modular synthesizer (standalone + VST3) for Linux and Windows with free Community Edition.
+
 - [Audacity](https://www.audacityteam.org/) - Audio file editor and analysis tool, great for cropping down sound effects and music tracks. `✓ open-source`.
 - [Ardour](https://ardour.org/) - A full realtime audio recording and editing suite. [Source Code](https://github.com/Ardour/ardour) `✓ open-source`.
 - [da-Share MultiPlay](https://www.da-share.com/software/multiplay/) - MultiPlay is a Windows based program designed to play audio cues for theatre or corporate use. It is free to use.
