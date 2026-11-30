@@ -72,6 +72,7 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 ### Audio tools
 
 - [ARTA](http://www.artalabs.hr/) - A collection of programs for audio measurements and analysis.
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free browser-local Web Audio and WebCodecs audio visualizer with 15 modes (spectrum, radial, lyric video, Spotify Canvas, sound wave art) and local MP4, WebM, PNG, and SVG export.
 - [REW](https://www.roomeqwizard.com/) - REW is free room acoustics analysis software for measuring and analysing room and loudspeaker responses. Free SMAART alternative.
 
 ## Video
