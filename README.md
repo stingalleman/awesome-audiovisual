@@ -72,6 +72,7 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 ### Audio tools
 
 - [ARTA](http://www.artalabs.hr/) - A collection of programs for audio measurements and analysis.
+- [PedalSort](https://pedalsort.com/tools) - Free, browser-based guitar pedalboard engineering toolkit featuring a searchable 966+ pedal mA Power List, DC Power Calculator, Signal Chain Impedance Advisor, and 1:1 Size Comparator.
 - [REW](https://www.roomeqwizard.com/) - REW is free room acoustics analysis software for measuring and analysing room and loudspeaker responses. Free SMAART alternative.
 
 ## Video
