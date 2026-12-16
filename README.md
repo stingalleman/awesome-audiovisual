@@ -86,8 +86,11 @@ See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readm
 
 - [Livescript](https://github.com/Netlob/livescript) - Insert a musical/theatre-script from Google Docs and use this for a live "autocue" and scroller with everyone on the site. `✓ open-source`.
 - [Ontime](https://github.com/cpvalente/ontime) - Browser-based application that manages event rundowns, scheduling, and cueing. Plan, track your schedule, manage automation and cross-department show information in one place. `✓ open-source`.
+- [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/) - `✓ open-source` OBS plugin with separate slide and presenter sources for PowerPoint and PDF decks. Official installers `⚠ not free` ($2 once). `C++` ([Source Code](https://github.com/srdjankotarlic/pptbridge-sk-obs))
+- [ProTimer](https://srdjankotarlic.github.io/protimer/) - `✓ open-source` Stage countdowns for speaker monitors and transparent OBS overlays, with OSC and Stream Deck control. Official installers `⚠ not free` ($1 once). `JavaScript` ([Source Code](https://github.com/srdjankotarlic/protimer))
 - [Remove Audio](https://remove-audio.com) — Free, browser-based audio remover for video files. Uses WebAssembly for local processing, no uploads needed. Supports batch mode for up to 20 clips.
 - [RunCue](https://runcue.fly.dev/) - `⚠ not free` Browser-based timer for webinar producers with separate control, speaker, and audience links plus private cues.
+- [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - `✓ open-source` Queue PowerPoint and PDF files and route slides, presenter view and operator controls to separate screens. Official installers `⚠ not free` ($3 once). `JavaScript` ([Source Code](https://github.com/srdjankotarlic/stagedeck))
 - [stagetimer.io](https://stagetimer.io) - Browser-based remote-controlled countdown timer.  `⚠ freemium`.
 
 ### CADs
