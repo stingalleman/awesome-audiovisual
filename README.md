@@ -111,6 +111,7 @@ Timecode is a sequence of numeric codes generated at regular intervals by a timi
 - [AES67 WebMeter](https://github.com/zjstraus/AES67-WebMeter) - Server that receives an AES67 audio stream and presents a webpage with meters. `✓ open-source`.
 - [meters.lv2](https://github.com/x42/meters.lv2) - meters.lv2 is a collection of audio-level meters with GUI in LV2 plugin format. `✓ open-source`.
 - [Open Sound Meter](https://opensoundmeter.com/) - Clean, open-source sound meter. Supports RTA, magnitude, phase and impulse response, coherence, group delay and more. `✓ open-source`.
+- [SpokesX Video Audio Loudness (LUFS) Calculator](https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator) - Free browser calculator for combined dialogue and music LUFS loudness, EBU R128/ATSC A/85 broadcast and streaming normalization, true-peak headroom, and two-pass FFmpeg loudnorm commands.
 
 ## Libraries and frameworks
 
