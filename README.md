@@ -72,6 +72,7 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 ### Audio tools
 
 - [ARTA](http://www.artalabs.hr/) - A collection of programs for audio measurements and analysis.
+- [Chroma Audio Free VST3 Plugins](https://haidood.github.io/chroma-release/free-vst-plugins/) - Free native 64-bit Windows VST3/VST2 studio plugins (ChromaWidener stereo widener and ChromaTransientShaper transient shaper) with no signup or dongle required.
 - [REW](https://www.roomeqwizard.com/) - REW is free room acoustics analysis software for measuring and analysing room and loudspeaker responses. Free SMAART alternative.
 
 ## Video
