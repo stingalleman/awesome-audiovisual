@@ -73,6 +73,7 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 - [ARTA](http://www.artalabs.hr/) - A collection of programs for audio measurements and analysis.
 - [REW](https://www.roomeqwizard.com/) - REW is free room acoustics analysis software for measuring and analysing room and loudspeaker responses. Free SMAART alternative.
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WebAssembly audio pitch (±12 semitones, -31.77 ct 432 Hz) and pitch-locked BPM (0.50x–2.00x) changer with Vocal Formant Protection, A/B rehearsal looping, and local 16-bit WAV / 192 kbps MP3 export. Zero server uploads.
 
 ## Video
 
