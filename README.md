@@ -71,6 +71,7 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 ### Audio tools
 
+- [AI Vocals Generator Mastering](https://aivocalsgenerator.com/ai-mastering/) - `⚠ freemium` Master one track in the browser to -14 or -16 LUFS and export WAV or MP3; mastering is free, AI vocal tracks are paid.
 - [ARTA](http://www.artalabs.hr/) - A collection of programs for audio measurements and analysis.
 - [REW](https://www.roomeqwizard.com/) - REW is free room acoustics analysis software for measuring and analysing room and loudspeaker responses. Free SMAART alternative.
 
