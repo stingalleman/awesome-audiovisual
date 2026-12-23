@@ -111,6 +111,7 @@ Timecode is a sequence of numeric codes generated at regular intervals by a timi
 - [AES67 WebMeter](https://github.com/zjstraus/AES67-WebMeter) - Server that receives an AES67 audio stream and presents a webpage with meters. `✓ open-source`.
 - [meters.lv2](https://github.com/x42/meters.lv2) - meters.lv2 is a collection of audio-level meters with GUI in LV2 plugin format. `✓ open-source`.
 - [Open Sound Meter](https://opensoundmeter.com/) - Clean, open-source sound meter. Supports RTA, magnitude, phase and impulse response, coherence, group delay and more. `✓ open-source`.
+- [QuietDwell Decibel Meter](https://www.quietdwellguide.com/tools/decibel-meter/) - Browser sound level meter with A/C/Z weighting, before/after test and CSV export. Uncalibrated estimates, can be off by 10 dB or more.
 
 ## Libraries and frameworks
 
