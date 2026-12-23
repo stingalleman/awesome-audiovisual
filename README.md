@@ -89,6 +89,7 @@ See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readm
 - [Remove Audio](https://remove-audio.com) — Free, browser-based audio remover for video files. Uses WebAssembly for local processing, no uploads needed. Supports batch mode for up to 20 clips.
 - [RunCue](https://runcue.fly.dev/) - `⚠ not free` Browser-based timer for webinar producers with separate control, speaker, and audience links plus private cues.
 - [stagetimer.io](https://stagetimer.io) - Browser-based remote-controlled countdown timer.  `⚠ freemium`.
+- [VixWall LED Wall Calculator](https://vixwall.com/calculator) - Free, no-login browser calculator for indoor LED video wall sizing, native resolution, single/3-phase peak amps, NovaStar processor port loads, and printable BOM PDF export.
 
 ### CADs
 
