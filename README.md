@@ -73,6 +73,7 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 - [ARTA](http://www.artalabs.hr/) - A collection of programs for audio measurements and analysis.
 - [REW](https://www.roomeqwizard.com/) - REW is free room acoustics analysis software for measuring and analysing room and loudspeaker responses. Free SMAART alternative.
+- [Subwoofer Bass Simulator](https://subwooferbasssimulator.com/) - Free browser-native 20Hz-200Hz Web Audio bass tone generator, logarithmic sweep tester, and 80Hz crossover check tool with built-in dynamics limiter.
 
 ## Video
 
