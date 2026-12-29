@@ -99,6 +99,7 @@ See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readm
 
 Timecode is a sequence of numeric codes generated at regular intervals by a timing synchronization system. Timecode is used in video production, show control and other applications which require temporal coordination or logging of recording or actions.
 
+- [ChronoTV](https://github.com/regulad/ChronoTV) - `✓ open-source` OBS Studio plugin that stamps each streamed frame with a MISB ST 0604 timestamp, genlocks OBS to the SMPTE ST 2059-1 frame grid, and lines up incoming streams by those stamps. `rust`
 - [El-Tee-See](http://elteesee.pehrhovey.net/) - LTC wav file generator.
 - [TCgenerator](https://github.com/dimitriCGNL/TCGenerator) - Reaper time marker to GrandMA2 TC Generator. `✓ open-source`.
 - [Timecode](https://github.com/MrExplode/Timecode) - ArtNet and LTC timecode generator, made with Java. `✓ open-source`.
