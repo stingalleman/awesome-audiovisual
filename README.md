@@ -84,6 +84,7 @@ See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readm
 
 **[`^        back to top        ^`](#Contents)**
 
+- [CueSync](https://www.cuesync.live/) - `⚠ not free` Show control for macOS and Windows. Fires lighting, video and playback cues from the music, a timecode or a GO button, on the desk and media server you already use.
 - [Livescript](https://github.com/Netlob/livescript) - Insert a musical/theatre-script from Google Docs and use this for a live "autocue" and scroller with everyone on the site. `✓ open-source`.
 - [Ontime](https://github.com/cpvalente/ontime) - Browser-based application that manages event rundowns, scheduling, and cueing. Plan, track your schedule, manage automation and cross-department show information in one place. `✓ open-source`.
 - [Remove Audio](https://remove-audio.com) — Free, browser-based audio remover for video files. Uses WebAssembly for local processing, no uploads needed. Supports batch mode for up to 20 clips.
@@ -99,6 +100,7 @@ See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readm
 
 Timecode is a sequence of numeric codes generated at regular intervals by a timing synchronization system. Timecode is used in video production, show control and other applications which require temporal coordination or logging of recording or actions.
 
+- [CueSync LTC Generator](https://www.cuesync.live/tools/ltc-generator) - Free, browser-based LTC timecode WAV generator: 23.976 to 30 fps, drop and non-drop, from any start time, up to 60 minutes.
 - [El-Tee-See](http://elteesee.pehrhovey.net/) - LTC wav file generator.
 - [TCgenerator](https://github.com/dimitriCGNL/TCGenerator) - Reaper time marker to GrandMA2 TC Generator. `✓ open-source`.
 - [Timecode](https://github.com/MrExplode/Timecode) - ArtNet and LTC timecode generator, made with Java. `✓ open-source`.
