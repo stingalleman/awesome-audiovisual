@@ -72,6 +72,7 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 ### Audio tools
 
 - [ARTA](http://www.artalabs.hr/) - A collection of programs for audio measurements and analysis.
+- [Audio file size and LUFS calculator](https://github.com/blureshot/audio-size-lufs-calc) - `✓ open-source` Estimate recording size and gain for a target loudness with a true peak check. `JavaScript`
 - [REW](https://www.roomeqwizard.com/) - REW is free room acoustics analysis software for measuring and analysing room and loudspeaker responses. Free SMAART alternative.
 
 ## Video
