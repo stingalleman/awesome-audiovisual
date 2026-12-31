@@ -80,6 +80,8 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readme).
 
+- [AVIZ](https://aviz.studio/) - `⚠ freemium` Node-based, music-reactive visuals in the browser and on macOS. The Mac app outputs Syphon and NDI; AVIZ PRO also drives lights from the music over Art-Net and sACN.
+
 ## Tools
 
 **[`^        back to top        ^`](#Contents)**
